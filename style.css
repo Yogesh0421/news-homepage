@@ -305,7 +305,6 @@ body {
         position: absolute;
         top: 60px;
         right: 0;
-        /* background: #333; */
         background-color: white;
         color: black;
         flex-direction: column;
@@ -324,14 +323,12 @@ body {
 
     .menu-btn {
         display: block;
-        /* show button only at <=640px */
     }
 
     .menu-btn #close {
         display: none;
     }
 
-    /* toggle icons */
     .menu-btn.active #hamburger {
         display: none;
     }
@@ -367,7 +364,6 @@ body {
         width: 100%;
         min-width: 30px;
         height: auto;
-        /* height: 60px; */
     }
 
     .cards {
